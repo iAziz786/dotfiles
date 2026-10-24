@@ -1,13 +1,29 @@
-# OPENSPEC:START
-# OpenSpec shell completions configuration
-fpath=("/Users/aziz/.oh-my-zsh/custom/completions" $fpath)
-autoload -Uz compinit
-# Only run compinit once per day to speed up startup
-if [[ -n ~/.zcompdump(#qN.m+1) ]]; then
-  compinit
-else
-  compinit -C
+# Keep PATH and fpath free of duplicates. A child shell inherits FPATH
+# (brew shellenv exports it), and a different fpath makes oh-my-zsh rebuild
+# its completion cache.
+typeset -U path fpath
+
+# Atuin PTY proxy: hand the terminal to the proxy before anything else, so
+# the outer shell does not load the rest of this file only to be replaced.
+if [[ -x "$HOME/.atuin/bin/atuin" ]]; then
+  . "$HOME/.atuin/bin/env"
+  eval "$(atuin pty-proxy init zsh)"
 fi
+
+# Completion paths. oh-my-zsh runs compinit once, so add every fpath entry
+# before it loads, and do not call compinit anywhere else in this file.
+fpath=(
+  "$HOME/.oh-my-zsh/custom/completions"
+  "$HOME/.zsh_completions"
+  "$HOME/.docker/completions"
+  "$HOME/.local/share/zsh/site-functions"
+  "$HOME/.grok/completions/zsh"
+  # Also added by .zprofile (brew shellenv, OrbStack), which non-login shells
+  # skip. List them here so every shell has the same fpath, in the same order.
+  /opt/homebrew/share/zsh/site-functions
+  /Applications/OrbStack.app/Contents/Resources/completions/zsh
+  $fpath
+)
 # OPENSPEC:END
 
 # If you come from bash you might have to change your $PATH.
@@ -89,11 +105,11 @@ ARCH=$(uname -m)
 # Add wisely, as too many plugins slow down shell startup.
 # Add GOPATH/bin if go is installed (must be before oh-my-zsh for hcloud plugin)
 export PATH=$PATH:/usr/local/go/bin
-command -v go &>/dev/null && export PATH="$PATH:$(go env GOPATH)/bin"
+export PATH="$PATH:${GOPATH:-$HOME/go}/bin"
 
 plugins=(git kubectl docker terraform aws jj hcloud)
 
-source $ZSH/oh-my-zsh.sh
+source "$ZSH/oh-my-zsh.sh"
 
 # User configuration
 
@@ -149,10 +165,29 @@ export PATH="$PATH:$HOME/.cargo/bin"
 [[ -d "$HOME/develop/flutter/bin" ]] && export PATH="$HOME/develop/flutter/bin:$PATH"
 
 
-[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+# Source a startup file only when it is a regular file that you own and that no
+# other account can write. A world-writable file here would run code in every
+# shell. Both files stay untracked, so keep them private.
+_source_private() {
+  local file=$1
+  [[ -f $file ]] || return 0
+  if [[ ! -O $file ]]; then
+    print -u2 "skip $file: not owned by $USER"
+    return 1
+  fi
+  zmodload -F zsh/stat b:zstat 2>/dev/null
+  local -A st
+  zstat -H st -- "$file" || return 1
+  if (( (st[mode] & 8#22) )); then
+    print -u2 "skip $file: group or other writable (mode ${(l:3::0:)$(([##8]st[mode]))})"
+    return 1
+  fi
+  source -- "$file"
+}
 
-# Add work related changes
-[ -f ~/.work.sh ] && source ~/.work.sh
+_source_private "$HOME/.fzf.zsh"
+_source_private "$HOME/.work.sh"
+unset -f _source_private
 
 # Cache dynamic completions instead of generating them every shell startup
 # Kubectl
@@ -161,7 +196,6 @@ if [[ $commands[kubectl] ]]; then
     mkdir -p "$HOME/.zsh_completions"
     kubectl completion zsh > "$HOME/.zsh_completions/_kubectl"
   fi
-  fpath=("$HOME/.zsh_completions" $fpath)
 fi
 
 # jj
@@ -172,7 +206,6 @@ if [[ $commands[jj] ]]; then
   fi
 fi
 
-[ -f ~/.env ] && source ~/.env
 
 # Lazy-load NVM to avoid slow startup
 export NVM_DIR="$HOME/.nvm"
@@ -193,7 +226,7 @@ npx() { unset -f node npm npx; nvm &>/dev/null; command npx "$@"; }
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$HOME/.local/bin:$PATH"
 
 # Docker using layer caching
-DOCKER_BUILDKIT=1
+export DOCKER_BUILDKIT=1
 
 # Homebrew paths
 if [[ "$OS" == "macos" ]]; then
@@ -217,6 +250,11 @@ fi
 
 eval "$(zoxide init zsh)"
 
+# Ctrl+F: fuzzy-jump to a folder with zoxide (works in any terminal)
+_zi_widget() { zle push-line; BUFFER="zi"; zle accept-line }
+zle -N _zi_widget
+bindkey '^F' _zi_widget
+
 # bun completions
 [ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
@@ -230,40 +268,44 @@ help() {
   "$@" --help 2>&1 | bathelp
 }
 
-
-. "$HOME/.atuin/bin/env"
+# ~/.atuin/bin/env is sourced at the top of this file, inside the pty-proxy guard.
 
 eval "$(starship init zsh)"
 eval "$(atuin init zsh)"
-# Docker CLI completions
-if [[ -d "$HOME/.docker/completions" ]]; then
-  fpath=($HOME/.docker/completions $fpath)
-fi
 
-# opencode
-[[ -d "$HOME/.opencode/bin" ]] && export PATH="$HOME/.opencode/bin:$PATH"
 
-# opencode
-export PATH=/Users/aziz/.opencode/bin:$PATH
 alias oc="opencode"
 
-# The next line updates PATH for the Google Cloud SDK.
-if [ -f '/private/tmp/google-cloud-sdk/path.zsh.inc' ]; then . '/private/tmp/google-cloud-sdk/path.zsh.inc'; fi
-
-# The next line enables shell command completion for gcloud.
-if [ -f '/private/tmp/google-cloud-sdk/completion.zsh.inc' ]; then . '/private/tmp/google-cloud-sdk/completion.zsh.inc'; fi
-
-# sentry
-fpath=("/Users/aziz/.local/share/zsh/site-functions" $fpath)
 
 
 # Added by Antigravity CLI installer
-export PATH="/Users/aziz/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
-# >>> grok installer >>>
-export PATH="$HOME/.grok/bin:$PATH"
-fpath=(~/.grok/completions/zsh $fpath)
-# <<< grok installer <<<
 
 # I make mistakes sometimes typing pi as `pio`
 command -v pi >/dev/null 2>&1 && alias pio="pi"
+
+# gcloud comes from the Homebrew cask (gcloud-cli): binaries are symlinked into
+# $(brew --prefix)/bin, so PATH needs no line here. Completion is a bashcompinit
+# shim that registers itself via the bash `complete` builtin, so it must be
+# sourced: zsh only autoloads functions from site-functions and never runs it.
+gcloud_comp="${HOMEBREW_PREFIX:-/opt/homebrew}/share/google-cloud-sdk/completion.zsh.inc"
+[[ -r "$gcloud_comp" ]] && source "$gcloud_comp"
+unset gcloud_comp
+
+# Added by cua-driver-rs installer — see https://github.com/trycua/cua
+# $HOME/.local/bin is already prepended by the Antigravity block above, so this
+# installer needs no second PATH line.
+
+# >>> grok installer >>>
+export PATH="$HOME/.grok/bin:$PATH"
+# <<< grok installer <<<
+
+# opencode
+export PATH="$HOME/.opencode/bin:$PATH"
+
+# typeset -U only dedupes on array assignment. Scalar PATH= lines above, plus
+# whatever third-party installers do, can still repeat entries (this collapsed
+# 57 entries to 41). Collapse once, after every PATH change in this file.
+path=($path)
+fpath=($fpath)
