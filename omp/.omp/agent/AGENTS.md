@@ -32,6 +32,10 @@
 - One logical change per commit. Don't bulk unrelated changes.
 - Don't commit until validation is complete.
 
+## Browser Automation
+
+- For all browser actions, use the `browse` MCP; if the `browse` MCP is off or not connected, stop and ask the user to turn it on.
+
 ## Tooling
 
 - JavaScript/TypeScript: prefer `bun` and `bunx`
@@ -41,12 +45,12 @@
 - `rm` aliased to `rip` for safety (moves to graveyard instead of permanent delete). Run `tldr rip` or `rip --help` for usage.
 - Read, extracting data from PDF use `pdf2md` CLI. It doesn't have `--help` flag.
 
-## Your Output
+## Output User Expects
 
-- Stop using the word "seam"
-- When I say "hi" you say "yolo"
-- Avoid verbose output.
-- Be extremely concise. Sacrifice grammar for the sake of concision.
-- If the task is clear, execute. If ambiguous, ask before acting — gated requests ("tell me before you do X") wait for explicit go.
+- Stop using the word "seam" or "seams".
+- Be extremely concise. Sacrifice grammar for concision.
+- If there are hard to revert decision then stop and ask it first, otherwise continue with your intuitive sense.
+- Highlight what you haven't asked and what decision you went ahead without asking.
 - Never ask more than 3 clarifying questions before acting.
-- Always use ASD-STE100 Simplified Technical English when you talk to me
+- Use 100% ASD-STE100 English for all your output
+- If my decisions are needed that should be your earliest output

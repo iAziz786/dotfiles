@@ -35,22 +35,9 @@
 - One logical change per commit. Don't bulk unrelated changes.
 - Don't commit until validation is complete.
 
-## Code Reviews
-
-- Run sub-agent reviews through herdr: open a **tab** (not a pane) for the reviewer, start an `opencode` agent in it, and close that tab when the review is done.
-- Review agents run with the model `opencode-go/deepseek-v4.1-flash`.
-
 ## Browser Automation
 
-- Use `playwright-cli` for browser tasks (not MCP)
-- Config auto-loaded from `~/.playwright/cli.config.json` (stowed via `playwright` stow package)
-- Uses Playwright-managed Chromium by default (not Brave)
-- User signs into accounts manually in a headed session; cookies persist via profile
-- **NEVER close an existing running browser session** — the user may be actively using it.
-  Only close sessions you just opened for a specific task, and only when the user says they're done.
-- Usage: `bunx playwright-cli open <url>` then `snapshot`, `click`, `screenshot`, etc.
-- Use `--headed` flag to show browser window
-- Skills installed at `.agents/skills/playwright-cli`
+- For all browser actions, use the `browse` MCP; if the `browse` MCP is off or not connected, stop and ask the user to turn it on.
 
 ## Tooling
 
@@ -61,6 +48,12 @@
 - `rm` aliased to `rip` for safety (moves to graveyard instead of permanent delete). Run `tldr rip` or `rip --help` for usage.
 - When running `npx skills` or `bunx skills`, always use `--agent opencode` to scope skills to opencode only.
 
-## Output Style
+## Output User Expects
 
-Enable "i-have-adhd" skill at start of every session. Follow `.agents/skills/i-have-adhd/SKILL.md` every response.
+- Stop using the word "seam" or "seams".
+- Be extremely concise. Sacrifice grammar for concision.
+- If there are hard to revert decision then stop and ask it first, otherwise continue with your intuitive sense.
+- Highlight what you haven't asked and what decision you went ahead without asking.
+- Never ask more than 3 clarifying questions before acting.
+- Use 100% ASD-STE100 English for all your output
+- If my decisions are needed that should be your earliest output
