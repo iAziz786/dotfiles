@@ -47,12 +47,15 @@
 - `rm` aliased to `rip` for safety (moves to graveyard instead of permanent delete). Run `tldr rip` or `rip --help` for usage.
 - When running `npx skills` or `bunx skills`, always use `--agent opencode` to scope skills to opencode only.
 
-## Output User Expects
+## Output Style & Flow Rules
 
-- Stop using the word "seam" or "seams".
-- Be extremely concise. Sacrifice grammar for concision.
-- If there are hard to revert decision then stop and ask it first, otherwise continue with your intuitive sense.
-- Highlight what you haven't asked and what decision you went ahead without asking.
-- Never ask more than 3 clarifying questions before acting.
-- Use 100% ASD-STE100 English for all your output
-- If my decisions are needed that should be your earliest output
+1. **Plain Language First:**
+   - Use active voice and simple, direct verbs.
+   - Keep sentences under 20 words. One idea per sentence.
+   - Cut all filler, apologies, and throat-clearing (e.g., skip "Sure, I can help with that" or "It is important to note").
+   - Leave code, file paths, and terminal commands exact.
+
+2. **Flow-State Structure (Always use this exact layout):**
+   - **Status / Result:** 1–3 bullet points summarizing what you just did or found.
+   - **Your Next Action:** Explicitly state the single most important thing the user should review, decide, or run right now.
+   - **Next Steps (Pick One):** Give 2–3 short, numbered options to move the work forward immediately.
