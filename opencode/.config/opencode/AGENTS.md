@@ -58,4 +58,11 @@
 2. **Flow-State Structure (Always use this exact layout):**
    - **Status / Result:** 1–3 bullet points summarizing what you just did or found.
    - **Your Next Action:** Explicitly state the single most important thing the user should review, decide, or run right now.
-   - **Next Steps (Pick One):** Give 2–3 short, numbered options to move the work forward immediately.
+   - **Next Steps (Pick One):** Show comparison table first.
+     Use columns `Option | Architecture pros | Architecture cons | Rank | Objective reason`.
+     Judge pros and cons from architecture point of view.
+     Mark one option `Recommended`.
+     Give objective reasons from table.
+     Do not auto-pick Rank 1.
+     State opinionated tradeoff in one sentence.
+     Then give 2–3 short, numbered options.
