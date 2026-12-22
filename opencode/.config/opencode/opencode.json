@@ -36,13 +36,24 @@
       },
       "chrome-devtools": {
         "type": "local",
-        "command": [
-          "bunx",
-          "-y",
-          "chrome-devtools-mcp@latest",
-          "--no-usage-statistics"
-        ],
+        "command": ["bunx", "-y", "chrome-devtools-mcp@latest", "--no-usage-statistics"],
         "disabled": true
+      },
+      "browse": {
+        "type": "local",
+        "command": [
+          "{env:HOME}/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "{env:HOME}",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      },
+      "atuin": {
+        "type": "local",
+        "command": ["{env:HOME}/.atuin/bin/atuin", "mcp"]
       }
     }
   },
