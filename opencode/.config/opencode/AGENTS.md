@@ -10,6 +10,15 @@
 
 - Do not test implementation details
 
+## Verification and scope
+
+- Run the tests for what you changed, once. Run the full suite once at the end. TDD's failing run doesn't count.
+- Don't benchmark, write timing tests, compare old and new, or re-run passing tests unless I ask. For a speed-up, test only that behavior is unchanged.
+- For a bug that's hard to reproduce, or a risky change like a migration, check as much as you need to.
+- Change only what I asked for. Don't fix other bugs you see.
+- Before the final reply, reread the code in every file you opened, including functions you did not change, and look for existing bugs: wrong output for some input, or async calls that interleave badly.
+- End every final reply with a line `Noticed: <each bug found, with file and function, not fixed>`, or `Noticed: nothing`.
+
 ## Commits
 
 - Use Conventional Commits: `type(scope): subject`
@@ -34,4 +43,4 @@
 - Don't overwhelm with too many choices or tangential rabbit holes
 - Don't bury the answer beneath unstructured prose or excessive verbosity
 - If I need to do something next, end your reply with `Next: <that action>`. Otherwise leave it out. Never put it in files, PRs or commits.
-- Do not suggest fix which are too narrow, fix architecture issues
+- Fix the root cause of what I asked, even if it is architectural
