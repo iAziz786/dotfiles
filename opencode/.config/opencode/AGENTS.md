@@ -19,6 +19,10 @@
 - Before the final reply, reread the code in every file you opened, including functions you did not change, and look for existing bugs: wrong output for some input, or async calls that interleave badly.
 - End every final reply with a line `Noticed: <each bug found, with file and function, not fixed>`, or `Noticed: nothing`.
 
+## Progress updates
+
+Before you start, tell me in a sentence or two what you plan to do. While you work, give me a short update whenever you start a major new part of the work, change your plan, or launch something slow.
+
 ## Commits
 
 - Use Conventional Commits: `type(scope): subject`
