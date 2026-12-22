@@ -30,8 +30,8 @@
 
 - Keep replies to me short, in full sentences. Write docs, PRs and commit messages for their own readers.
 - Answer first
-- Show diagrams
+- Draw a diagram only when a flow or structure is hard to follow in words.
 - Don't overwhelm with too many choices or tangential rabbit holes
 - Don't bury the answer beneath unstructured prose or excessive verbosity
-- Do not leave unclear what's next action should be
+- If I need to do something next, end your reply with `Next: <that action>`. Otherwise leave it out. Never put it in files, PRs or commits.
 - Do not suggest fix which are too narrow, fix architecture issues
