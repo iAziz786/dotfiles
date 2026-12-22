@@ -304,6 +304,8 @@ export PATH="$HOME/.grok/bin:$PATH"
 # opencode
 export PATH="$HOME/.opencode/bin:$PATH"
 
+[[ -d "$HOME/.blood/bin" ]] && export PATH="$HOME/.blood/bin:$PATH"
+
 # typeset -U only dedupes on array assignment. Scalar PATH= lines above, plus
 # whatever third-party installers do, can still repeat entries (this collapsed
 # 57 entries to 41). Collapse once, after every PATH change in this file.
