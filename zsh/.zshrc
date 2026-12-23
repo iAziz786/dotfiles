@@ -207,19 +207,6 @@ if [[ $commands[jj] ]]; then
 fi
 
 
-# Lazy-load NVM to avoid slow startup
-export NVM_DIR="$HOME/.nvm"
-nvm() {
-  unset -f nvm
-  [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-  [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
-  nvm "$@"
-}
-# Also lazy-load node/npm/npx so they trigger nvm load
-node() { unset -f node npm npx; nvm &>/dev/null; command node "$@"; }
-npm() { unset -f node npm npx; nvm &>/dev/null; command npm "$@"; }
-npx() { unset -f node npm npx; nvm &>/dev/null; command npx "$@"; }
-
 # NeoVim paths
 [[ -d "$HOME/.local/nvim/bin" ]] && export PATH="$PATH:$HOME/.local/nvim/bin"
 
