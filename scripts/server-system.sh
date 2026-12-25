@@ -88,8 +88,9 @@ apt_base() {
 }
 
 dotfiles_and_mise() {
-  as_user 'test -d "$HOME/dotfiles/.git" || git clone --depth 1 '"$DOTFILES_URL"' "$HOME/dotfiles"'
-  as_user 'cd "$HOME/dotfiles" && stow --restow mise'
+  as_user 'test -d "$HOME/Documents/github.com/iAziz786/dotfiles/.git" || git clone --depth 1 '"$DOTFILES_URL"' "$HOME/Documents/github.com/iAziz786/dotfiles"'
+  as_user 'cd "$HOME/Documents/github.com/iAziz786/dotfiles" && stow --restow mise'
+  as_user 'test -L "$HOME/.agents" || ln -s Documents/github.com/iAziz786/dotfiles/.agents "$HOME/.agents"'
   as_user 'test -d "$HOME/.oh-my-zsh" || git clone --depth 1 https://github.com/ohmyzsh/ohmyzsh.git "$HOME/.oh-my-zsh"'
   run chsh -s /bin/zsh "$TARGET_USER"
   as_user 'curl -fsSL https://mise.run | MISE_INSTALL_HELP=0 sh'
@@ -134,7 +135,7 @@ Environment=MISE_YES=1
 EnvironmentFile=-%h/.config/mise/github.env
 WorkingDirectory=%h
 ExecStartPre=-%h/.local/bin/mise self-update -y --no-plugins
-ExecStartPre=-/usr/bin/git -C %h/dotfiles pull --ff-only origin main
+ExecStartPre=-/usr/bin/git -C %h/Documents/github.com/iAziz786/dotfiles pull --ff-only origin main
 ExecStart=%h/.local/bin/mise upgrade --global
 TimeoutStartSec=25min
 StandardOutput=journal
