@@ -29,6 +29,7 @@ uv = "0.14"
 rust = "stable"
 go = "1.27"
 java = "temurin-21"
+ruby = "3"
 android-sdk = { version = "latest", packages = ["platform-tools"] }
 jj = "0.48"
 gh = "2"
