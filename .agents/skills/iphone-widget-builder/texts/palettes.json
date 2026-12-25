@@ -1,0 +1,18 @@
+[
+  {"name":"light red","light":["#FEC4BE","#FFABA3","#371210","#371210BF","#8A0314","#371210B8"],"dark":["#431614","#572220","#FFEDEB","#FFEDEBB8","#FFB0A9","#FFEDEB9E"]},
+  {"name":"light orange","light":["#FFC79B","#FFB06E","#321800","#321800BF","#6B3900","#321800B8"],"dark":["#3C1E01","#512A01","#FEEFE3","#FEEFE3B8","#FFB578","#FEEFE39E"]},
+  {"name":"light yellow","light":["#F3D350","#E6C103","#261F01","#261F01BF","#564700","#261F01B8"],"dark":["#2F2601","#403400","#F7F2DF","#F7F2DFB8","#E2C65B","#F7F2DF9E"]},
+  {"name":"light green","light":["#99EBAA","#7CDD93","#04270F","#04270FBF","#005725","#04270FB8"],"dark":["#042F12","#0D401E","#E7F7E9","#E7F7E9B8","#86DF9A","#E7F7E99E"]},
+  {"name":"light sky","light":["#A5DDFE","#7DCFFE","#012333","#012333BF","#024E6E","#012333B8"],"dark":["#012A3E","#003A54","#E5F4FE","#E5F4FEB8","#85D2FE","#E5F4FE9E"]},
+  {"name":"light blue","light":["#C0D4FE","#A8C4FE","#111E3B","#111E3BBF","#1B3D9C","#111E3BB8"],"dark":["#152448","#21335E","#ECF2FE","#ECF2FEB8","#ADC7FF","#ECF2FE9E"]},
+  {"name":"light purple","light":["#E0C8FE","#D5B2FF","#261736","#261736BF","#5D258B","#261736B8"],"dark":["#2E1C41","#3F2956","#F5EEFF","#F5EEFFB8","#D7B6FF","#F5EEFF9E"]},
+  {"name":"light pink","light":["#FFBFDC","#FFA3CF","#331123","#331123BF","#800953","#331123B8"],"dark":["#3E162B","#53223B","#FFECF4","#FFECF4B8","#FFA9D2","#FFECF49E"]},
+  {"name":"deep red","light":["#9E0117","#810010","#FFFFFF","#FFFFFFC7","#FFD57B","#FFFFFFBF"],"dark":["#69040D","#4F0107","#FFFFFF","#FFFFFFB8","#FFD57B","#FFFFFF9E"]},
+  {"name":"black and orange","light":["#121214","#232326","#FFFFFF","#FFFFFFB3","#FEC394","#FFFFFF8C"],"dark":["#121214","#232326","#FFFFFF","#FFFFFFB3","#FEC394","#FFFFFF8C"]},
+  {"name":"black and yellow","light":["#121214","#232326","#FFFFFF","#FFFFFFB3","#F4CE23","#FFFFFF8C"],"dark":["#121214","#232326","#FFFFFF","#FFFFFFB3","#F4CE23","#FFFFFF8C"]},
+  {"name":"deep green","light":["#03642B","#015122","#FFFFFF","#FFFFFFC7","#EFDD71","#FFFFFFBF"],"dark":["#01421A","#003011","#FFFFFF","#FFFFFFB8","#EFDD71","#FFFFFF9E"]},
+  {"name":"deep sky","light":["#045A7E","#014867","#FFFFFF","#FFFFFFC7","#FED48C","#FFFFFFBF"],"dark":["#003A54","#012A3E","#FFFFFF","#FFFFFFB8","#FED48C","#FFFFFF9E"]},
+  {"name":"deep blue","light":["#2046B4","#173796","#FFFFFF","#FFFFFFC7","#F6DA6F","#FFFFFFBF"],"dark":["#132D77","#0B1F5B","#FFFFFF","#FFFFFFB8","#F6DA6F","#FFFFFF9E"]},
+  {"name":"deep purple","light":["#6B2AA0","#571F84","#FFFFFF","#FFFFFFC7","#FFC9E1","#FFFFFFBF"],"dark":["#451B69","#331150","#FFFFFF","#FFFFFFB8","#FFC9E1","#FFFFFF9E"]},
+  {"name":"deep pink","light":["#930660","#79014E","#FFFFFF","#FFFFFFC7","#FED2A0","#FFFFFFBF"],"dark":["#61073F","#49022E","#FFFFFF","#FFFFFFB8","#FED2A0","#FFFFFF9E"]}
+]
