@@ -272,6 +272,9 @@ export PATH="$HOME/.local/bin:$PATH"
 # I make mistakes sometimes typing pi as `pio`
 command -v pi >/dev/null 2>&1 && alias pio="pi"
 
+# Pi in bash-only mode (no MCP, extensions, or skills, incl. project-level): `pie`, `pie -p "..."`, `pie -c`
+command -v pi >/dev/null 2>&1 && alias pie="pi --tools bash --no-mcp --no-extensions --no-skills -e $HOME/.pi/agent/extensions/meter.ts"
+
 # gcloud comes from the Homebrew cask (gcloud-cli): binaries are symlinked into
 # $(brew --prefix)/bin, so PATH needs no line here. Completion is a bashcompinit
 # shim that registers itself via the bash `complete` builtin, so it must be
