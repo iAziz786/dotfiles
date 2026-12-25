@@ -83,7 +83,7 @@ apt_base() {
   export DEBIAN_FRONTEND=noninteractive
   run dpkg --configure -a || warn "dpkg configure recovery failed"
   run apt-get update || return 1
-  run apt-get install -y ca-certificates curl git stow unzip xz-utils file python3 libatomic1 build-essential zsh || return 1
+  run apt-get install -y ca-certificates curl git stow unzip xz-utils file python3 libatomic1 build-essential zsh libx11-6 libxi6 libxtst6 || return 1
   run apt-get install -y adb || warn "adb package not installed"
 }
 
