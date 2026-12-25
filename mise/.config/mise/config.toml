@@ -48,6 +48,7 @@ copilot = "latest"
 atuin = "latest"
 starship = "latest"
 herdr = "latest"
+eza = "latest"
 
 "aqua:getsentry/toolkit/cli" = "4"
 "npm:@opencode/browse" = "latest"
