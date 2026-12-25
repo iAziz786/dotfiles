@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 set -uo pipefail
+if [[ -w /var/log ]]; then
+  exec > >(tee -a /var/log/server-system.log) 2>&1
+fi
 
 DRY_RUN="${DRY_RUN:-0}"
 TARGET_USER="${TARGET_USER:-}"
@@ -78,14 +81,17 @@ step() {
 
 apt_base() {
   export DEBIAN_FRONTEND=noninteractive
+  run dpkg --configure -a || warn "dpkg configure recovery failed"
   run apt-get update || return 1
-  run apt-get install -y ca-certificates curl git stow unzip xz-utils file python3 libatomic1 build-essential || return 1
+  run apt-get install -y ca-certificates curl git stow unzip xz-utils file python3 libatomic1 build-essential zsh zoxide || return 1
   run apt-get install -y adb || warn "adb package not installed"
 }
 
 dotfiles_and_mise() {
   as_user 'test -d "$HOME/dotfiles/.git" || git clone --depth 1 '"$DOTFILES_URL"' "$HOME/dotfiles"'
   as_user 'cd "$HOME/dotfiles" && stow --restow mise'
+  as_user 'test -d "$HOME/.oh-my-zsh" || git clone --depth 1 https://github.com/ohmyzsh/ohmyzsh.git "$HOME/.oh-my-zsh"'
+  run chsh -s /bin/zsh "$TARGET_USER"
   as_user 'curl -fsSL https://mise.run | MISE_INSTALL_HELP=0 sh'
   as_user 'test -x "$HOME/.local/bin/mise"'
 }

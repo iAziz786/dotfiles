@@ -2,7 +2,6 @@
 lockfile = false
 upgrade.auto_prune = true
 upgrade.prune_after = "7d"
-self_update.auto = "1d"
 
 [env]
 GROK_DISABLE_AUTOUPDATER = "1"
@@ -20,6 +19,7 @@ CLOUDSDK_COMPONENT_MANAGER_DISABLE_UPDATE_CHECK = "true"
 SENTRY_CLI_NO_UPDATE_CHECK = "1"
 SUPABASE_NO_UPDATE_NOTIFIER = "1"
 BLOOD_TOOLCHAIN_AUTO = "0"
+ANDROID_SDK_ACCEPT_LICENSES = "1"
 
 [tools]
 bun = "1"
@@ -28,6 +28,8 @@ python = "3.14"
 uv = "0.14"
 rust = "stable"
 go = "1.27"
+java = "temurin-21"
+android-sdk = { version = "latest", packages = ["platform-tools"] }
 jj = "0.48"
 gh = "2"
 gcloud = "latest"
@@ -51,6 +53,7 @@ herdr = "latest"
 "npm:@opencode/browse" = "latest"
 "npm:cf" = "latest"
 "npm:sidetone" = { version = "latest", allow_low_downloads = true }
+"http:razorpay" = { version = "latest", url = 'https://razorpay.com/cli/latest/razorpay_{{ os(macos="mac-os") }}_{{ arch(x64="x86_64", arm64="arm64") }}.tar.gz', version_list_url = "https://api.github.com/repos/razorpay/razorpay-cli/tags", version_json_path = ".[].name", version_order = "semver" }
 
 [tools."github:anomalyco/opentunnel"]
 version = "0.7"
@@ -65,3 +68,6 @@ linux-x64 = { asset_pattern = "selfhost-linux-x86_64", format = "raw" }
 linux-arm64 = { asset_pattern = "selfhost-linux-aarch64", format = "raw" }
 macos-x64 = { asset_pattern = "selfhost-macos-x86_64", format = "raw" }
 macos-arm64 = { asset_pattern = "selfhost-macos-aarch64", format = "raw" }
+
+[tasks.update-hermes]
+run = 'command -v hermes >/dev/null 2>&1 && hermes update --yes || curl -fsSL https://hermesagent.com/install.sh | bash -s -- --non-interactive'
