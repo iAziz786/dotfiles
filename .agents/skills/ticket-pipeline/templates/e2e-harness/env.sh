@@ -1,0 +1,15 @@
+export TAG=e2e7337
+export WT=~/Documents/github.com/selfhost-dev/selfhost-7337
+export S=/private/tmp/claude-501/-Users-aziz-Documents-github-com-selfhost-dev-selfhost/942dc7ef-d896-4f0b-bbcc-4aa56dbfc204/scratchpad/orch7337
+export E2E=$S/e2e
+export AWS_ACCESS_KEY_ID=e2e7337
+export AWS_SECRET_ACCESS_KEY=e2e7337
+export AWS_REGION=us-east-1
+export AWS_DEFAULT_REGION=us-east-1
+export AWS_EC2_METADATA_DISABLED=true
+for svc in EC2 IAM SSM S3 STS BACKUP DLM CLOUDWATCH SERVICEQUOTAS GLUE ROUTE53 FREETIER EBS SQS KMS CLOUDWATCHLOGS AUTOSCALING ELB ELBV2 RDS DYNAMODB SECRETSMANAGER CLOUDFORMATION ECR ECS EKS LAMBDA EVENTS PRICING ORGANIZATIONS; do
+  export "AWS_ENDPOINT_URL_${svc}=http://127.0.0.1:31337"
+done
+export AWS_ENDPOINT_URL=http://127.0.0.1:31337
+export CLICKHOUSE_TEMPORARY_HA_RESIZE_ENABLED_ORGANIZATION_PIDS=org_e2e7337_1
+export SSL_CERT_FILE=$S/e2e/webhook_cert.pem

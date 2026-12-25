@@ -1,0 +1,25 @@
+# Review 1: independent review of #7343 (READ ONLY)
+
+You have no prior context. The ticket is the requirement.
+- Requirement: `gh issue view 7343 -R selfhost-dev/selfhost --comments`. It is a BEHAVIOUR-PRESERVING prefactor (#7335/#7336 scope — pause, wait_until, node/agent loss — is out of scope).
+- Approved design decisions (also requirement): section "Decisions on the scout's open questions (final)" in $S/orch7343/WORK-BRIEF.md (customer cancel no enqueue; routine no-ops silent rows, only impossible pairs page; sixth kind hold; guard scope = status/cancel fields/terminal moves/ResizeRunJob enqueues, creation allowlisted; Switch::Finish order kept; sweep pages once per run per kind, give-up kwargs unchanged, 15m re-enqueue dedup kept; one exception boundary, no effect in a rescue).
+- Code: worktree ~/Documents/github.com/selfhost-dev/selfhost-7343, branch refactor/7343-resize-outcome-dispatcher (7 commits).
+  Diff: `git -C <worktree> diff origin/main...HEAD`, `git -C <worktree> log origin/main..HEAD`. ~1070 deleted lines (much is comment stripping) — check every NON-comment deletion for lost behaviour, esp. resize_run_job.rb, resize_run_sweep_job.rb, cancel_cleanup.rb, copy_backup.rb, switch.rb, switch/finish.rb, resize_run_action.rb.
+- Repo standards: AGENTS.md, CODING_STANDARDS.md, .agents/rules/api-breaking-changes.md in the worktree.
+($S = /private/tmp/claude-501/-Users-aziz-Documents-github-com-selfhost-dev-selfhost/942dc7ef-d896-4f0b-bbcc-4aa56dbfc204/scratchpad)
+
+READ ONLY: never edit, create, delete or move repo files; no git writes. No network except gh read. No docker, no db:migrate. You MAY run tests:
+`cd <worktree> && DB_NAME_TEST=selfhost_db_test_7343 PARALLEL_WORKERS=1 bin/rails test <files>` and `bin/rubocop <files>`.
+Tools: rg not grep, fd not find. Never read a >100-line file in full. The ONLY file you write: OUT.
+
+Check:
+1. Spec: every acceptance criterion — met / partial / missing, file:line evidence. Is the dispatcher REALLY the sole writer (rg every status/request_cancel!/complete!/fail!/cancel!/cancel_with_event!/start_step! status write/ResizeRunJob perform_later|set outside dispatcher + allowlist)? Does the guard test actually catch a violation (self-test)? Any RetryLater (or other control-flow raise converted wrongly) left? Any effect inside a rescue? Is the table explicit with no default and exhaustive?
+2. Behaviour preservation: for each deleted/moved branch name the equivalent new path. Specifically: FailurePolicy step-aware mapping (type_not_offered refuses only at check); post-switch cancel refusal (touch_shield, :switch_in_progress); cancelling→cancelled with ScalingEvent + ScheduledNativeBackupsJob; cleanup exhausted hold (+ alert_once + billing cap); copy retry 3 attempts + temporary_ha_copy_failed; cleanup retry delays 5/15/25/15m; sweep: live-job skip, 15m cache dedup, ≥1 day give-up rules, cancel_without_members!, bounded ddl_blocked resume ≤12, give-up billing cap/copy-cleanup/DDL-unblock; Switch HALT/COMPLETED + halt_after_claim! alerts; Switch::Finish complete! before finish_step!; Keeper Refused/TaskPoller Cancelled/SafeStopDetected mapping; cancel API symbols→HTTP codes/payloads; enqueue counts.
+3. Tests: were existing tests weakened? Diff every edited existing test (resize_run_job_test, resize_run_refusal_test, resize_run_sweep_job_test, copy_backup_test, cancel_cleanup_test): list every deleted/loosened assertion and whether the replacement asserts the same behaviour. New tests: does each handler have a test that fails if the handler is deleted? Scenario tests through real job+sweep with fakes only at edges? Sweep page-once tests? #7334 regression? Run all affected tests and report counts. If the change alters a database's state (resize, failover, HA on/off, node replacement, version upgrade, configuration change, restore, fork): is there a before/after snapshot test, and are the declared changes exact?
+4. Contracts: statuses, step names/order, Continuable config, refusal codes, ScalingEvent details, webhook payload, cancel API codes/messages, existing OpsAlertService kwargs unchanged?
+5. Standards: zero comments in touched files, source files ≤500 LOC, resize_run_job.rb ≤472, layer guard, Conventional Commits without ticket number in title, no implementation-detail tests.
+6. Simplification: what in this diff can go, for net less code with the same behaviour? Look for validation already asserted upstream or whose absence gives an acceptable error downstream, over-generalised functions, one-use helpers, and tests that are redundant or low value. Name what to delete or inline and the approximate lines saved. Tag each finding `[minor] simplify:`. There may be none; if so, write "Simplification: none".
+
+OUT: $S/orch7343/REVIEW-1.md
+Format: numbered findings `F<n> [blocker|major|minor] file:line — problem — required fix`. Then criteria table, test run result, verdict SHIP or FIX.
+Last line: `STATUS DONE <date -u +%FT%TZ>` (run date in the same append command). ≤150 lines.
