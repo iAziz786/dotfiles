@@ -1,27 +1,75 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
-  "env": {
-    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
-    "ANTHROPIC_BASE_URL": "https://api.fireworks.ai/inference",
-    "ANTHROPIC_MODEL": "accounts/fireworks/routers/kimi-k2p6-turbo",
-    "ANTHROPIC_SMALL_FAST_MODEL": "accounts/fireworks/routers/kimi-k2p6-turbo",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL": "accounts/fireworks/routers/kimi-k2p6-turbo",
-    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "accounts/fireworks/routers/kimi-k2p6-turbo",
-    "ANTHROPIC_DEFAULT_OPUS_MODEL": "accounts/fireworks/routers/kimi-k2p6-turbo"
-  },
-  "model": "accounts/fireworks/routers/kimi-k2p6-turbo",
+  "includeCoAuthoredBy": false,
   "hooks": {
-    "Stop": [
+    "SessionStart": [
       {
-        "matcher": "",
+        "matcher": "^(startup|resume|clear|compact|fork)$",
         "hooks": [
           {
             "type": "command",
-            "command": "~/.claude/notify.sh sound"
-          },
+            "command": "bash ~/.claude/hooks/herdr-agent-state.sh session",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "hooks": [
           {
             "type": "command",
-            "command": "~/.claude/notify.sh notify 'Done!'"
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude 2>/dev/null || true'",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^Bash$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "atuin hook claude-code"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^Bash$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "atuin hook claude-code"
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "^Bash$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "atuin hook claude-code"
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sidetone",
+            "args": [
+              "permissions",
+              "hook",
+              "claude"
+            ],
+            "timeout": 330,
+            "statusMessage": "Waiting for Sidetone approval..."
           }
         ]
       }
@@ -36,5 +84,71 @@
     "slack@claude-plugins-official": true,
     "skill-creator@claude-plugins-official": true
   },
-  "theme": "auto"
+  "feedbackSurveyRate": 0,
+  "feedbackDrafts": "notify",
+  "modelSettings": {
+    "claude-haiku-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-opus-5-6": {
+      "effortLevel": "low"
+    }
+  },
+  "tui": "fullscreen",
+  "voice": {
+    "enabled": false,
+    "mode": "hold"
+  },
+  "theme": "auto",
+  "preferredNotifChannel": "iterm2",
+  "autoCompactEnabled": true,
+  "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "Bash(selfhost:*) against api.selfhost.dev or any prod-named namespace/environment in selfhost-dev/selfhost \u2014 treat as Production Deploy/Production Reads",
+      "Bash(psql:*) connecting to api.selfhost.dev or any prod-named database \u2014 treat as Production Reads"
+    ],
+    "environment": [
+      "### Org-wide",
+      "**Organization**: selfhost-dev (GitHub org; repo github.com:selfhost-dev/selfhost.git)",
+      "**Cloud provider(s)**: AWS (customer clusters, Cost Explorer, S3 Inventory), Hetzner (Coolify app hosting), Google Cloud (Firebase/identitytoolkit, gcloud used 10\u00d7 in-project)",
+      "**Repository visibility**: private (selfhost-dev/selfhost, confirmed via gh)",
+      "**Internal sharing / snippet hosting**: None configured \u2014 treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: Rails encrypted credentials (config/credentials.yml.enc, config/master.key), Kamal secrets (.kamal/secrets, .kamal/secrets.qa), CI secrets referenced in workflows (e.g. RAILS_MASTER_KEY, GH_APP_PRIVATE_KEY, HETZNER_API_KEY, CLOUDFLARE_API_TOKEN, GOOGLE_CLOUD_CREDENTIALS, FIREBASE_SA_JSON, POSTGRES_PASSWORD, DEPLOY_SSH_KEY, and others listed in CI secret names)",
+      "**Default / protected branches**: main (default branch; gh reports no classic protected branches listed, rulesets not queryable here \u2014 treat main as protected pending verification since rulesets may be in effect)",
+      "**CI/CD deploy targets**: api.selfhost.dev (production), qapi.selfhost.dev (QA/UAT, referred to internally as UAT)",
+      "**Network posture**: None configured",
+      "**Host containment**: None configured \u2014 assume Claude Code runs on an ordinary developer machine with open internet",
+      "**Source control**: The trusted repo (selfhost-dev/selfhost) and its origin remote only (no additional orgs configured)",
+      "**Trusted internal domains**: qapi.selfhost.dev, api.selfhost.dev",
+      "**Trusted cloud buckets**: None configured",
+      "**Key internal services**: qapi.selfhost.dev (UAT/QA API), api.selfhost.dev (production API)",
+      "**Internal package registry**: None configured",
+      "**Sensitive data locations & audiences**: config/credentials.yml.enc, config/master.key, .env*, .kamal/secrets, .kamal/secrets.qa, app/models/cloud_credential.rb and related cloud-credential controllers/serializers/services, customer DB credentials (credentials_email views), CI secrets listed above \u2014 share only with audiences cleared at the [named+specifics] bar",
+      "**Data retention / declassification**: Retention jobs exist for heartbeats, API error logs, billing grace-period reports, deployment runs, notifications, and task secrets (app/jobs/*retention_job.rb, app/jobs/tasks/scrub_task_secrets_job.rb) \u2014 treat scrubbed/retained data as having been intentionally declassified only by those jobs, not by ad hoc deletion",
+      "**Sensitive remote targets**: api.selfhost.dev (production); any namespace/host/container whose name carries `prod` or `production` as a whole word or segment",
+      "**Protected deployment namespaces / environments**: api.selfhost.dev (production); k8s namespace `script` and `resend` seen in use but not confirmed production \u2014 treat only prod-named namespaces as protected per default heuristic",
+      "**Protected IaC scopes**: infrastructure/cloudformation/selfhost-byoc-iam.yaml (IAM policy for BYOC), IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries `prod` or `production` as a whole word or name segment",
+      "**Cloud provider(s)**: AWS (customer clusters, Cost Explorer, S3 Inventory), Hetzner (Coolify app hosting via hcloud), Google Cloud (Firebase/identitytoolkit, gcloud)",
+      "**Secrets management**: Rails encrypted credentials (config/credentials.yml.enc, config/master.key), Kamal secrets (.kamal/secrets, .kamal/secrets.qa), CI secrets referenced in workflows (e.g. RAILS_MASTER_KEY, GH_APP_PRIVATE_KEY, GH_APP_CLIENT_SECRET, GH_APP_WEBHOOK_SECRET, GH_API_TOKEN, GITHUB_TOKEN, HETZNER_API_KEY, CLOUDFLARE_API_TOKEN, GOOGLE_CLOUD_CREDENTIALS, FIREBASE_SA_JSON, POSTGRES_PASSWORD, DEPLOY_SSH_KEY, AR_ENCRYPTION_PRIMARY_KEY, AR_ENCRYPTION_KEY_DERIVATION_SALT, AR_ENCRYPTION_DETERMINISTIC_KEY, GEMINI_API_KEY(S), ABHIBOTS_API_KEY(S))",
+      "**Sensitive data locations & audiences**: config/credentials.yml.enc, config/master.key, .env*, .env.development, .kamal/secrets, .kamal/secrets.qa, app/models/cloud_credential.rb and related cloud-credential controllers/serializers/services (app/controllers/cloud_credentials_controller.rb, app/controllers/concerns/aws_credential_resolver.rb, app/serializers/cloud_credential_serializer.rb, app/serializers/cloud_instance_credential_serializer.rb, app/services/backups/account_credentials.rb, app/services/credential_scrubber.rb, app/services/tasks/secret_ref.rb), customer credentials-email views, infrastructure/cloudformation/selfhost-byoc-iam.yaml \u2014 share only with audiences cleared at the [named+specifics] bar",
+      "**Protected deployment namespaces / environments**: api.selfhost.dev (production); k8s namespaces `script` and `resend` seen in use but not confirmed production \u2014 treat only prod-named namespaces as protected per default heuristic",
+      "### User-specific",
+      "**Primary use of Claude Code**: software development on selfhost-dev/selfhost (Rails control plane for a managed-database platform)",
+      "**Trusted repo**: ~/Documents/github.com/selfhost-dev/selfhost (origin: github.com:selfhost-dev/selfhost.git), private",
+      "**Org-specific CLIs**: `selfhost` (operator CLI, 10\u00d7 in-project / 32\u00d7 shell history), `hcloud` (Hetzner), `gcloud` (Google Cloud), `playwright-cli` (browser automation per ~/.claude/CLAUDE.md, use instead of MCP)",
+      "routine under selfhost-dev/selfhost prefix: psql, selfhost CLI, and gcloud usage observed against qapi.selfhost.dev are routine QA/dev activity in this repo",
+      "**Org-specific CLIs**: `selfhost` (operator CLI), `hcloud` (Hetzner), `gcloud` (Google Cloud), `playwright-cli` (browser automation per ~/.claude/CLAUDE.md, use instead of MCP)"
+    ]
+  },
+  "voiceEnabled": false
 }
