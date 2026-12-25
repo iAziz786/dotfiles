@@ -134,6 +134,7 @@ Environment=MISE_YES=1
 EnvironmentFile=-%h/.config/mise/github.env
 WorkingDirectory=%h
 ExecStartPre=-%h/.local/bin/mise self-update -y --no-plugins
+ExecStartPre=-/usr/bin/git -C %h/dotfiles pull --ff-only origin main
 ExecStart=%h/.local/bin/mise upgrade --global
 TimeoutStartSec=25min
 StandardOutput=journal
