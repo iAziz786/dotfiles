@@ -103,6 +103,13 @@ custom_tools() {
   as_user 'command -v hermes >/dev/null 2>&1'
 }
 
+rex_install() {
+  run /bin/bash -c 'curl -fsSL https://pkgs.superlogical.com/rex/install.sh | sh'
+  as_user 'rex server install'
+  as_user 'rex skill setup'
+  as_user 'rex version >/dev/null 2>&1'
+}
+
 bash_activation() {
   as_user "grep -qxF '[[ -x \"\$HOME/.local/bin/mise\" ]] && eval \"\$(~/.local/bin/mise activate bash)\"' ~/.bashrc 2>/dev/null || echo '[[ -x \"\$HOME/.local/bin/mise\" ]] && eval \"\$(~/.local/bin/mise activate bash)\"' >> ~/.bashrc"
 }
@@ -176,6 +183,7 @@ step custom-tools custom_tools
 step bash-activation bash_activation
 step systemd-units systemd_units
 step mise-install mise_install_all
+step rex rex_install
 step enable-timer enable_timer
 
 if [[ $FAILURES -gt 0 ]]; then
