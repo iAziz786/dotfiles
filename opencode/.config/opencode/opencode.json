@@ -53,16 +53,8 @@
       },
       "atuin": {
         "type": "local",
-        "command": ["{env:HOME}/.atuin/bin/atuin", "mcp"]
+        "command": ["atuin", "mcp"]
       }
-    }
-  },
-  "agent": {
-    "explore": {
-      "disable": true
-    },
-    "general": {
-      "disable": true
     }
   },
   "lsp": true
