@@ -49,6 +49,8 @@ atuin = "latest"
 starship = "latest"
 herdr = "latest"
 eza = "latest"
+fzf = "latest"
+zoxide = "latest"
 
 "aqua:getsentry/toolkit/cli" = "4"
 "npm:@opencode/browse" = "latest"
