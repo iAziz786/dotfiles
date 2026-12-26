@@ -54,8 +54,8 @@ Keep the full block id each split prints, and stop if it is empty. Then:
 | `watch.sh` prints | Do |
 |---|---|
 | `STOPPED <pane> <state>` | Check the output file has its closing line (`RESULT DONE`, `FIX DONE`, `VERDICT` or `STATUS DONE`). With it, check the work and clean up. Without it the worker is stuck or asking: `rex capture -b <pane>`, then answer or replace it. |
-| `CONTEXT <pane> compacted 1 <tokens>` | It passed 200k, summarised itself and is still working. Log it and keep watching. When it finishes, check its work against the brief with extra care, since a summary can drop details. |
-| `CONTEXT <pane> compacted 2 <tokens>` or more, or `compact-failed` | The task was too big. Send escape, wait for `STOPPED`, and close the pane. Split what is left, judged from `git diff` and its result file, into smaller tasks for fresh workers. |
+| `CONTEXT <pane> compacted <n> <tokens>` | It summarised itself and is still working. Log it and keep watching, whatever the count. When it finishes, check its work against the brief with extra care, since a summary can drop details. |
+| `CONTEXT <pane> compact-failed` | Log it and keep watching. |
 | `GONE <pane>` | The pane closed. Judge what is done from `git status` and its result file, then replace the worker. |
 | `STILL WORKING` | Nine minutes passed without a change. Run it again. |
 

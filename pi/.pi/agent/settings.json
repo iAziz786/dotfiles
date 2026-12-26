@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.1.0",
+  "lastChangelogVersion": "1.11.0",
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4.1-flash",
   "defaultThinkingLevel": "low",
@@ -9,16 +9,26 @@
     "npm:pi-token-burden",
     "npm:@ff-labs/pi-fff",
     "npm:pi-web-access",
-    "npm:@iaziz786/pi-merge-gateway-login",
+    "npm:@iaziz786/pi-merge-gateway-login@0.8.0",
     "npm:@iaziz786/pi-cmd-login",
     "npm:@iaziz786/pi-footer"
   ],
   "theme": "catppuccin-mocha",
   "skills": [],
   "compaction": {
-    "enabled": false
+    "enabled": true
   },
-  "showCacheMissNotices": true,
   "tuiMode": "fullscreen",
-  "cacheWarming": "idle"
+  "cacheWarming": "idle",
+  "deviceId": "f45d9aaf-aaec-4fc9-93d5-749cc78b2d5f",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-token-burden\",\"scope\":\"user\"}": "0.6.5",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0"
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
+  }
 }
