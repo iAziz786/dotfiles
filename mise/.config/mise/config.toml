@@ -54,6 +54,7 @@ fzf = "latest"
 zoxide = "latest"
 bat = "latest"
 cloudflared = "latest"
+vultr-cli = "latest"
 "cargo:rm-improved" = "0.13.1"
 
 "aqua:getsentry/toolkit/cli" = "4"
