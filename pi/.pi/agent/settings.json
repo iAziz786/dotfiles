@@ -16,7 +16,11 @@
   "theme": "catppuccin-mocha",
   "skills": [],
   "compaction": {
-    "enabled": true
+    "enabled": true,
+    "modelOverrides": {
+      "opencode-go/deepseek-v4.1-flash": { "reserveTokens": 800000 },
+      "opencode-go/muse-ember-1.1": { "reserveTokens": 848576 }
+    }
   },
   "tuiMode": "fullscreen",
   "cacheWarming": "idle",
