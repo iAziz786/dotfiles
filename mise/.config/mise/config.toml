@@ -52,6 +52,7 @@ herdr = "latest"
 eza = "latest"
 fzf = "latest"
 zoxide = "latest"
+"cargo:rm-improved" = "0.13.1"
 
 "aqua:getsentry/toolkit/cli" = "4"
 "npm:@opencode/browse" = "latest"
