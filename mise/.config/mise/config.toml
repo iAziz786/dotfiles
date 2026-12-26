@@ -53,6 +53,7 @@ eza = "latest"
 fzf = "latest"
 zoxide = "latest"
 bat = "latest"
+cloudflared = "latest"
 "cargo:rm-improved" = "0.13.1"
 
 "aqua:getsentry/toolkit/cli" = "4"
