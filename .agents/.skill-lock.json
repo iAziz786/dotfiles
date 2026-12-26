@@ -1,724 +1,696 @@
 {
-  "version": 3,
-  "skills": {
-    "agent-browser": {
-      "source": "vercel-labs/agent-browser",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
-      "skillPath": "skills/agent-browser/SKILL.md",
-      "skillFolderHash": "c1470a475a0472fceda2401ea6763708a91680a8",
-      "installedAt": "2026-05-02T08:00:30.349Z",
-      "updatedAt": "2026-05-08T16:07:22.397Z"
-    },
-    "aws-cleanrooms": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/analytics-skills/aws-cleanrooms/SKILL.md",
-      "skillFolderHash": "b80fb407793b8d006af37c461ba3c5b46794ce7f",
-      "installedAt": "2026-05-08T02:34:57.202Z",
-      "updatedAt": "2026-05-08T02:34:57.202Z"
-    },
-    "connecting-to-data-source": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/analytics-skills/connecting-to-data-source/SKILL.md",
-      "skillFolderHash": "fdf1a9393a6f69a1af34c7f4c62a8faed79fb47b",
-      "installedAt": "2026-05-08T02:34:57.204Z",
-      "updatedAt": "2026-05-08T02:34:57.204Z"
-    },
-    "creating-data-lake-table": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/analytics-skills/creating-data-lake-table/SKILL.md",
-      "skillFolderHash": "e002d486de553feac687ee4ba99af15e75993efa",
-      "installedAt": "2026-05-08T02:34:57.204Z",
-      "updatedAt": "2026-05-08T02:34:57.204Z"
-    },
-    "exploring-data-catalog": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/analytics-skills/exploring-data-catalog/SKILL.md",
-      "skillFolderHash": "4465693dcbb638f022b1505f50fb5e87fd746408",
-      "installedAt": "2026-05-08T02:34:57.204Z",
-      "updatedAt": "2026-05-08T02:34:57.204Z"
-    },
-    "finding-data-lake-assets": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/analytics-skills/finding-data-lake-assets/SKILL.md",
-      "skillFolderHash": "59fe4adaa717e7d9fb77d82681a26d610f48544a",
-      "installedAt": "2026-05-08T02:34:57.204Z",
-      "updatedAt": "2026-05-08T02:34:57.204Z"
-    },
-    "ingesting-into-data-lake": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/analytics-skills/ingesting-into-data-lake/SKILL.md",
-      "skillFolderHash": "ce8177c4719c055afa851b1622699d3f1556fb4c",
-      "installedAt": "2026-05-08T02:34:57.205Z",
-      "updatedAt": "2026-05-08T02:34:57.205Z"
-    },
-    "querying-data-lake": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/analytics-skills/querying-data-lake/SKILL.md",
-      "skillFolderHash": "1266553803006b206ef0a072ef64e007eea2a787",
-      "installedAt": "2026-05-08T02:34:57.205Z",
-      "updatedAt": "2026-05-08T02:34:57.205Z"
-    },
-    "aws-messaging-and-streaming": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/application-integration-skills/aws-messaging-and-streaming/SKILL.md",
-      "skillFolderHash": "5ab79526db0a98dae1970c69c2d989b975a1493d",
-      "installedAt": "2026-05-08T02:34:57.205Z",
-      "updatedAt": "2026-05-08T02:34:57.205Z"
-    },
-    "aws-billing-and-cost-management": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/cloud-financial-management-skills/aws-billing-and-cost-management/SKILL.md",
-      "skillFolderHash": "9dc888f5f189c7b211e2d36793cb1253ce98953c",
-      "installedAt": "2026-05-08T02:34:57.206Z",
-      "updatedAt": "2026-05-08T02:34:57.206Z"
-    },
-    "aws-containers": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/aws-containers/SKILL.md",
-      "skillFolderHash": "017cb03b8e4f4bced10db287a4292507ff633753",
-      "installedAt": "2026-05-08T02:34:57.206Z",
-      "updatedAt": "2026-05-08T02:34:57.206Z"
-    },
-    "aws-serverless": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/aws-serverless/SKILL.md",
-      "skillFolderHash": "cc41705dc06b1ca0fcbde1680cc5b5bcda64c2d2",
-      "installedAt": "2026-05-08T02:34:57.206Z",
-      "updatedAt": "2026-05-08T02:34:57.206Z"
-    },
-    "connecting-lambda-to-api-gateway": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/connecting-lambda-to-api-gateway/SKILL.md",
-      "skillFolderHash": "80e0dfcca4bc14f12b06ba613cfdc979681f0c43",
-      "installedAt": "2026-05-08T02:34:57.207Z",
-      "updatedAt": "2026-05-08T02:34:57.207Z"
-    },
-    "connecting-lambda-to-dynamodb": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/connecting-lambda-to-dynamodb/SKILL.md",
-      "skillFolderHash": "762da6fb1de0d08103abefe49a297eeabbe23ef1",
-      "installedAt": "2026-05-08T02:34:57.207Z",
-      "updatedAt": "2026-05-08T02:34:57.207Z"
-    },
-    "creating-api-gateway-stage": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/creating-api-gateway-stage/SKILL.md",
-      "skillFolderHash": "aa4383643c66913d2aab87f7db82cb844dda722b",
-      "installedAt": "2026-05-08T02:34:57.207Z",
-      "updatedAt": "2026-05-08T02:34:57.207Z"
-    },
-    "creating-ec2-image-builder-pipeline": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/creating-ec2-image-builder-pipeline/SKILL.md",
-      "skillFolderHash": "d49b1ae433714535d6cd29c6da33e7a645c361e0",
-      "installedAt": "2026-05-08T02:34:57.207Z",
-      "updatedAt": "2026-05-08T02:34:57.207Z"
-    },
-    "debugging-lambda-timeouts": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/debugging-lambda-timeouts/SKILL.md",
-      "skillFolderHash": "bf7b53b5fed2fa75250838c57e9c40e3b754580b",
-      "installedAt": "2026-05-08T02:34:57.208Z",
-      "updatedAt": "2026-05-08T02:34:57.208Z"
-    },
-    "launching-ec2-instance-with-best-practices": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/launching-ec2-instance-with-best-practices/SKILL.md",
-      "skillFolderHash": "e50b82e9b67a9da646144c6ad02c7811e28dd930",
-      "installedAt": "2026-05-08T02:34:57.208Z",
-      "updatedAt": "2026-05-08T02:34:57.208Z"
-    },
-    "routing-traffic-with-route53-and-cloudfront": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/routing-traffic-with-route53-and-cloudfront/SKILL.md",
-      "skillFolderHash": "ea90e85557da03144c28e321ddfa9574dca3a063",
-      "installedAt": "2026-05-08T02:34:57.208Z",
-      "updatedAt": "2026-05-08T02:34:57.208Z"
-    },
-    "setting-up-ec2-instance-profiles": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/compute-skills/setting-up-ec2-instance-profiles/SKILL.md",
-      "skillFolderHash": "c26b1086801dde18805963ddf3320d6c10c5b3a5",
-      "installedAt": "2026-05-08T02:34:57.209Z",
-      "updatedAt": "2026-05-08T02:34:57.209Z"
-    },
-    "creating-amazon-aurora-db-cluster-with-instances": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/database-skills/creating-amazon-aurora-db-cluster-with-instances/SKILL.md",
-      "skillFolderHash": "203a74e7dd1f77ce262d83af9b26879a2d3a016f",
-      "installedAt": "2026-05-08T02:34:57.209Z",
-      "updatedAt": "2026-05-08T02:34:57.209Z"
-    },
-    "exporting-rds-to-s3": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/database-skills/exporting-rds-to-s3/SKILL.md",
-      "skillFolderHash": "c962322eb8138f07034c6c3c27a1193a7f2589ef",
-      "installedAt": "2026-05-08T02:34:57.209Z",
-      "updatedAt": "2026-05-08T02:34:57.209Z"
-    },
-    "aws-cdk": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/developer-tools-skills/aws-cdk/SKILL.md",
-      "skillFolderHash": "8dc8340aa5c9bec5e46005e95760a1eea790612c",
-      "installedAt": "2026-05-08T02:34:57.210Z",
-      "updatedAt": "2026-05-08T02:34:57.210Z"
-    },
-    "aws-sdk-js-v3-usage": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/developer-tools-skills/aws-sdk-js-v3-usage/SKILL.md",
-      "skillFolderHash": "62ae8b88569e68b87ed62072dc17867e795781d3",
-      "installedAt": "2026-05-08T02:34:57.210Z",
-      "updatedAt": "2026-05-08T02:34:57.210Z"
-    },
-    "aws-sdk-python-usage": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/developer-tools-skills/aws-sdk-python-usage/SKILL.md",
-      "skillFolderHash": "b5a86516c050d6ff82d964d2e1105c34095e4ad6",
-      "installedAt": "2026-05-08T02:34:57.210Z",
-      "updatedAt": "2026-05-08T02:34:57.210Z"
-    },
-    "aws-sdk-swift-usage": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/developer-tools-skills/aws-sdk-swift-usage/SKILL.md",
-      "skillFolderHash": "b09094fc5e414983df038fe40a2d34c433ca2d14",
-      "installedAt": "2026-05-08T02:34:57.211Z",
-      "updatedAt": "2026-05-08T02:34:57.211Z"
-    },
-    "aws-amplify": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/frontend-skills/aws-amplify/SKILL.md",
-      "skillFolderHash": "c5b539171b79500d87b02c65afc09be47ae3a781",
-      "installedAt": "2026-05-08T02:34:57.211Z",
-      "updatedAt": "2026-05-08T02:34:57.211Z"
-    },
-    "amazon-bedrock": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/generative-ai-skills/amazon-bedrock/SKILL.md",
-      "skillFolderHash": "28660af7f6b6a3cb5b2e8a21180f0da6ebcb2cb9",
-      "installedAt": "2026-05-08T02:34:57.211Z",
-      "updatedAt": "2026-05-08T02:34:57.211Z"
-    },
-    "aws-cloudformation": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/management-tools-skills/aws-cloudformation/SKILL.md",
-      "skillFolderHash": "69a91535a43dfdc533236be21d6ffc5b34203e93",
-      "installedAt": "2026-05-08T02:34:57.212Z",
-      "updatedAt": "2026-05-08T02:34:57.212Z"
-    },
-    "aws-transform": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/migration-and-modernization-skills/aws-transform/SKILL.md",
-      "skillFolderHash": "936ccdc2f0aa7fa640ff945c0ab4e5c431a7841a",
-      "installedAt": "2026-05-08T02:34:57.212Z",
-      "updatedAt": "2026-05-08T02:34:57.212Z"
-    },
-    "configuring-vpc-endpoints-for-private-aws-service-access": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/networking-and-content-delivery-skills/configuring-vpc-endpoints-for-private-aws-service-access/SKILL.md",
-      "skillFolderHash": "76457e7c587bd9645ac96d826c9eb79f99d1a4b9",
-      "installedAt": "2026-05-08T02:34:57.212Z",
-      "updatedAt": "2026-05-08T02:34:57.212Z"
-    },
-    "connecting-vpcs-with-peering": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/networking-and-content-delivery-skills/connecting-vpcs-with-peering/SKILL.md",
-      "skillFolderHash": "8ed93fac71631b3ac7cddb54164af9e0ecf0453e",
-      "installedAt": "2026-05-08T02:34:57.213Z",
-      "updatedAt": "2026-05-08T02:34:57.213Z"
-    },
-    "creating-production-vpc-multi-az": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/networking-and-content-delivery-skills/creating-production-vpc-multi-az/SKILL.md",
-      "skillFolderHash": "43bdf725c9dd95e32e39ecfda4611be37fd0f573",
-      "installedAt": "2026-05-08T02:34:57.213Z",
-      "updatedAt": "2026-05-08T02:34:57.213Z"
-    },
-    "enabling-lambda-vpc-internet-access": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/networking-and-content-delivery-skills/enabling-lambda-vpc-internet-access/SKILL.md",
-      "skillFolderHash": "15c7631388cdb45b054f2ddd9cfb1f02e3bc81cd",
-      "installedAt": "2026-05-08T02:34:57.213Z",
-      "updatedAt": "2026-05-08T02:34:57.213Z"
-    },
-    "aws-observability": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/operations-skills/aws-observability/SKILL.md",
-      "skillFolderHash": "cbe016ec1e11ace37ef44cd3fcb073af99d11052",
-      "installedAt": "2026-05-08T02:34:57.214Z",
-      "updatedAt": "2026-05-08T02:34:57.214Z"
-    },
-    "setting-up-cloudtrail-multi-region": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/operations-skills/setting-up-cloudtrail-multi-region/SKILL.md",
-      "skillFolderHash": "c9a911c9edba7d4646b39762f44396979ed564dd",
-      "installedAt": "2026-05-08T02:34:57.214Z",
-      "updatedAt": "2026-05-08T02:34:57.214Z"
-    },
-    "setting-up-cloudwatch-alarm-notifications": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/operations-skills/setting-up-cloudwatch-alarm-notifications/SKILL.md",
-      "skillFolderHash": "8a3719681b1ea1b4ac3081660fef606be9b2b97c",
-      "installedAt": "2026-05-08T02:34:57.214Z",
-      "updatedAt": "2026-05-08T02:34:57.214Z"
-    },
-    "troubleshooting-application-failures": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/operations-skills/troubleshooting-application-failures/SKILL.md",
-      "skillFolderHash": "75db7ac1a70f399dbc8068e610e9f89774edf3bb",
-      "installedAt": "2026-05-08T02:34:57.214Z",
-      "updatedAt": "2026-05-08T02:34:57.214Z"
-    },
-    "aws-iam": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/security-and-identity-skills/aws-iam/SKILL.md",
-      "skillFolderHash": "667f7853452e6dd8ff9c8aeec2a5613f46d5f843",
-      "installedAt": "2026-05-08T02:34:57.215Z",
-      "updatedAt": "2026-05-08T02:34:57.215Z"
-    },
-    "creating-secrets-using-best-practices": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/security-and-identity-skills/creating-secrets-using-best-practices/SKILL.md",
-      "skillFolderHash": "5f7fcd14f274f94619f8aeb68b7b9e6a26d1d3a5",
-      "installedAt": "2026-05-08T02:34:57.215Z",
-      "updatedAt": "2026-05-08T02:34:57.215Z"
-    },
-    "securing-s3-buckets": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/storage-skills/securing-s3-buckets/SKILL.md",
-      "skillFolderHash": "5b9ad4ca5296ec8bf36ecd853fcad465cd6f9e84",
-      "installedAt": "2026-05-08T02:34:57.215Z",
-      "updatedAt": "2026-05-08T02:34:57.215Z"
-    },
-    "storing-and-querying-vectors": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/storage-skills/storing-and-querying-vectors/SKILL.md",
-      "skillFolderHash": "88b15245e5571e329a3a2b7082fee10eb28d8c31",
-      "installedAt": "2026-05-08T02:34:57.216Z",
-      "updatedAt": "2026-05-08T02:34:57.216Z"
-    },
-    "troubleshooting-efs": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/storage-skills/troubleshooting-efs/SKILL.md",
-      "skillFolderHash": "8dc5677a0139655d26031e31c380ec189a3a40aa",
-      "installedAt": "2026-05-08T02:34:57.216Z",
-      "updatedAt": "2026-05-08T02:34:57.216Z"
-    },
-    "troubleshooting-s3-files": {
-      "source": "aws/agent-toolkit-for-aws",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
-      "skillPath": "skills/storage-skills/troubleshooting-s3-files/SKILL.md",
-      "skillFolderHash": "58bd3c28eea95066415cd8e5c30709075ddf63a0",
-      "installedAt": "2026-05-08T02:34:57.216Z",
-      "updatedAt": "2026-05-08T02:34:57.216Z"
-    },
-    "last30days": {
-      "source": "mvanhorn/last30days-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mvanhorn/last30days-skill.git",
-      "skillPath": "skills/last30days/SKILL.md",
-      "skillFolderHash": "63ee58e42ad33abd1e5b114f8f28f367681cb8ff",
-      "installedAt": "2026-06-14T03:48:20.295Z",
-      "updatedAt": "2026-06-14T03:48:20.295Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
-      "installedAt": "2026-06-14T03:48:27.659Z",
-      "updatedAt": "2026-06-14T03:48:27.659Z"
-    },
-    "handoff": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/handoff/SKILL.md",
-      "skillFolderHash": "184d485ae68a2132893a94239b2b85d253e6152b",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-07-07T03:40:14.253Z",
-      "updatedAt": "2026-08-06T00:08:55.818Z"
-    },
-    "to-spec": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/to-spec/SKILL.md",
-      "skillFolderHash": "dc32a36159f99c854cb470f371106cd38513a15f",
-      "installedAt": "2026-07-09T11:58:43.715Z",
-      "updatedAt": "2026-08-06T00:27:40.346Z"
-    },
-    "to-tickets": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/to-tickets/SKILL.md",
-      "skillFolderHash": "80c1bedbdaa72a4abd524055013accb4fe0ea8c4",
-      "installedAt": "2026-07-09T11:59:14.440Z",
-      "updatedAt": "2026-08-06T00:27:53.020Z"
-    },
-    "grill-me": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/grill-me/SKILL.md",
-      "skillFolderHash": "c817f6f36acd483294144694a935a76d3e3eb101",
-      "installedAt": "2026-07-09T12:00:17.061Z",
-      "updatedAt": "2026-07-26T01:59:53.309Z"
-    },
-    "grilling": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/grilling/SKILL.md",
-      "skillFolderHash": "fd99bcbb818f7ef766b83656fb5fac0b58e223ad",
-      "installedAt": "2026-07-09T12:00:30.092Z",
-      "updatedAt": "2026-08-06T00:09:25.151Z"
-    },
-    "caveman": {
-      "source": "JuliusBrussee/caveman",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
-      "skillPath": "skills/caveman/SKILL.md",
-      "skillFolderHash": "3e4386ca694c65a65ba84024f0fe2646a8c9076a",
-      "installedAt": "2026-07-10T03:09:51.343Z",
-      "updatedAt": "2026-08-04T00:47:57.484Z"
-    },
-    "implement": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/implement/SKILL.md",
-      "skillFolderHash": "f07d230f645fc9ac390cf13a450bbff12ad791a3",
-      "installedAt": "2026-07-12T04:45:27.996Z",
-      "updatedAt": "2026-07-28T05:52:53.004Z"
-    },
-    "code-review": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/code-review/SKILL.md",
-      "skillFolderHash": "956ad60120cc6e88a9a879a8eaa26e19026b974d",
-      "installedAt": "2026-07-12T04:53:27.457Z",
-      "updatedAt": "2026-08-06T00:28:18.314Z"
-    },
-    "tdd": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/tdd/SKILL.md",
-      "skillFolderHash": "0a727bd358b855cbcc1c35cfff21ef31f9ffb8de",
-      "installedAt": "2026-07-12T05:31:30.222Z",
-      "updatedAt": "2026-07-28T05:54:26.070Z"
-    },
-    "search": {
-      "source": "iAziz786/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/iAziz786/skills.git",
-      "skillPath": "search/SKILL.md",
-      "skillFolderHash": "4e8bc57e77356794a209bbab189611d855e8a546",
-      "installedAt": "2026-07-24T10:49:11.279Z",
-      "updatedAt": "2026-07-24T11:50:43.857Z"
-    },
-    "gh-stack": {
-      "source": "github/gh-stack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/github/gh-stack.git",
-      "skillPath": "skills/gh-stack/SKILL.md",
-      "skillFolderHash": "c95c8b5b4dd850f3fef007b304428f5684f2fb87",
-      "installedAt": "2026-07-31T03:43:39.628Z",
-      "updatedAt": "2026-07-31T03:43:39.628Z"
-    },
-    "proposal": {
-      "source": "iAziz786/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/iAziz786/skills.git",
-      "skillPath": "proposal/SKILL.md",
-      "skillFolderHash": "08d99bc17263d9cb94f5d360f077e10b34e42937",
-      "installedAt": "2026-08-03T02:47:00.819Z",
-      "updatedAt": "2026-08-03T02:47:00.819Z"
-    },
-    "to-questionnaire": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/to-questionnaire/SKILL.md",
-      "skillFolderHash": "7c4d04fb4d77824d7d98433ee7a8b17dde5efa13",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-06T00:11:41.861Z",
-      "updatedAt": "2026-08-06T00:11:41.861Z"
-    },
-    "research": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/research/SKILL.md",
-      "skillFolderHash": "972a34cd8128b7952b7eb279b06715862db906a7",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-06T00:29:15.957Z",
-      "updatedAt": "2026-08-06T00:29:15.957Z"
-    },
-    "prototype": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/prototype/SKILL.md",
-      "skillFolderHash": "57569dda16077a016b8fb82494dbf9f6430d7cc4",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-06T00:29:29.325Z",
-      "updatedAt": "2026-08-07T13:28:13.835Z"
-    },
-    "diagnosing-bugs": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
-      "skillFolderHash": "463c81def888fefa77b894837d301d9ed70e0994",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:08:15.261Z",
-      "updatedAt": "2026-08-07T13:08:15.261Z"
-    },
-    "triage": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/triage/SKILL.md",
-      "skillFolderHash": "b20940845332f540e3f17b0cb32d45fd8c2298bf",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:09:25.168Z",
-      "updatedAt": "2026-08-07T13:09:25.168Z"
-    },
-    "wait-what": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/wait-what/SKILL.md",
-      "skillFolderHash": "6abe708f1bf253158a037ac49faea2944e2809dc",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:11:49.155Z",
-      "updatedAt": "2026-08-07T13:11:49.155Z"
-    },
-    "improve-codebase-architecture": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
-      "skillFolderHash": "6a971d1f5b109ac817e18c0f0419c2a32d60f26a",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:11:59.592Z",
-      "updatedAt": "2026-08-07T13:11:59.592Z"
-    },
-    "setup-matt-pocock-skills": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "skillFolderHash": "abf20c04a4aa8a37ff20aa7286f28857150f8b8d",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:12:45.384Z",
-      "updatedAt": "2026-08-07T13:12:45.384Z"
-    },
-    "grill-with-docs": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
-      "skillFolderHash": "5fdcdeedf2d0c73b3ecb1da0a464dd885590f8d6",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:17:10.209Z",
-      "updatedAt": "2026-08-07T13:17:10.209Z"
-    },
-    "domain-modeling": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
-      "skillFolderHash": "959e63161ff78b4b1cd553b2c0e09e0c68418e5f",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:25:38.565Z",
-      "updatedAt": "2026-08-07T13:25:38.565Z"
-    },
-    "wayfinder": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/wayfinder/SKILL.md",
-      "skillFolderHash": "48c3a8b0a9705d6310d37f7f9b53bcb2c55955c7",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:25:48.840Z",
-      "updatedAt": "2026-08-07T13:25:48.840Z"
-    },
-    "codebase-design": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/codebase-design/SKILL.md",
-      "skillFolderHash": "20b7cd1dd1fe5b0bd37ba72649f3a29375574b5b",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:26:11.658Z",
-      "updatedAt": "2026-08-07T13:26:11.658Z"
-    },
-    "ask-matt": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/ask-matt/SKILL.md",
-      "skillFolderHash": "c9c83b11b1a0c91c555ed6ade5ba67f6d6b103d4",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:27:54.092Z",
-      "updatedAt": "2026-08-07T13:27:54.092Z"
-    },
-    "resolving-merge-conflicts": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/resolving-merge-conflicts/SKILL.md",
-      "skillFolderHash": "6aa1ed0b40fac0ebea5c0cf6f2addf82c99b6323",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:28:46.120Z",
-      "updatedAt": "2026-08-07T13:28:46.120Z"
-    },
-    "writing-for-agents": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
-      "skillFolderHash": "bd9c9c4762db0a9a094fd419316ebd4b0444d06e",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-07T13:29:37.363Z",
-      "updatedAt": "2026-08-07T13:29:37.363Z"
-    },
-    "herdr": {
-      "source": "herdrdev/herdr",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/herdrdev/herdr.git",
-      "skillPath": "skills/herdr/SKILL.md",
-      "skillFolderHash": "4821f1d39ccae24b9b274b03184edaaf198a3994",
-      "installedAt": "2026-08-08T01:16:17.968Z",
-      "updatedAt": "2026-08-08T01:16:17.968Z"
-    },
-    "show-me": {
-      "source": "humanlayer/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/humanlayer/skills.git",
-      "skillPath": "plugins/show-me/skills/show-me/SKILL.md",
-      "skillFolderHash": "a8eda6381157e27b067400b46cdf395da68b8670",
-      "installedAt": "2026-08-13T01:42:59.963Z",
-      "updatedAt": "2026-08-13T01:42:59.963Z"
-    },
-    "teach": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/teach/SKILL.md",
-      "skillFolderHash": "15f8c86d39ef834e643d092733ca899b59049067",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-08-16T12:18:24.941Z",
-      "updatedAt": "2026-08-16T12:18:24.941Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
   "lastSelectedAgents": [
     "amp",
-    "antigravity",
-    "antigravity-cli",
     "cline",
     "codex",
     "cursor",
-    "deepagents",
+    "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
+    "kilo",
     "kimi-code-cli",
     "opencode",
+    "pi",
     "warp",
-    "zed"
-  ]
+    "zed",
+    "claude-code"
+  ],
+  "skills": {
+    "agent-browser": {
+      "installedAt": "2026-05-02T08:00:30.349Z",
+      "skillFolderHash": "c1470a475a0472fceda2401ea6763708a91680a8",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "updatedAt": "2026-05-08T16:07:22.397Z"
+    },
+    "amazon-bedrock": {
+      "installedAt": "2026-05-08T02:34:57.211Z",
+      "skillFolderHash": "28660af7f6b6a3cb5b2e8a21180f0da6ebcb2cb9",
+      "skillPath": "skills/generative-ai-skills/amazon-bedrock/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.211Z"
+    },
+    "ask-matt": {
+      "installedAt": "2026-08-07T13:27:54.092Z",
+      "skillFolderHash": "d6a0d9bf3cdc78cbfcbd6466ac5fd3deffb52877",
+      "skillPath": "skills/engineering/ask-matt/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-12T11:34:10.842Z"
+    },
+    "aws-amplify": {
+      "installedAt": "2026-05-08T02:34:57.211Z",
+      "skillFolderHash": "c5b539171b79500d87b02c65afc09be47ae3a781",
+      "skillPath": "skills/frontend-skills/aws-amplify/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.211Z"
+    },
+    "aws-billing-and-cost-management": {
+      "installedAt": "2026-05-08T02:34:57.206Z",
+      "skillFolderHash": "9dc888f5f189c7b211e2d36793cb1253ce98953c",
+      "skillPath": "skills/cloud-financial-management-skills/aws-billing-and-cost-management/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.206Z"
+    },
+    "aws-cdk": {
+      "installedAt": "2026-05-08T02:34:57.210Z",
+      "skillFolderHash": "8dc8340aa5c9bec5e46005e95760a1eea790612c",
+      "skillPath": "skills/developer-tools-skills/aws-cdk/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.210Z"
+    },
+    "aws-cleanrooms": {
+      "installedAt": "2026-05-08T02:34:57.202Z",
+      "skillFolderHash": "b80fb407793b8d006af37c461ba3c5b46794ce7f",
+      "skillPath": "skills/analytics-skills/aws-cleanrooms/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.202Z"
+    },
+    "aws-cloudformation": {
+      "installedAt": "2026-05-08T02:34:57.212Z",
+      "skillFolderHash": "69a91535a43dfdc533236be21d6ffc5b34203e93",
+      "skillPath": "skills/management-tools-skills/aws-cloudformation/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.212Z"
+    },
+    "aws-containers": {
+      "installedAt": "2026-05-08T02:34:57.206Z",
+      "skillFolderHash": "017cb03b8e4f4bced10db287a4292507ff633753",
+      "skillPath": "skills/compute-skills/aws-containers/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.206Z"
+    },
+    "aws-iam": {
+      "installedAt": "2026-05-08T02:34:57.215Z",
+      "skillFolderHash": "667f7853452e6dd8ff9c8aeec2a5613f46d5f843",
+      "skillPath": "skills/security-and-identity-skills/aws-iam/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.215Z"
+    },
+    "aws-messaging-and-streaming": {
+      "installedAt": "2026-05-08T02:34:57.205Z",
+      "skillFolderHash": "5ab79526db0a98dae1970c69c2d989b975a1493d",
+      "skillPath": "skills/application-integration-skills/aws-messaging-and-streaming/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.205Z"
+    },
+    "aws-observability": {
+      "installedAt": "2026-05-08T02:34:57.214Z",
+      "skillFolderHash": "cbe016ec1e11ace37ef44cd3fcb073af99d11052",
+      "skillPath": "skills/operations-skills/aws-observability/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.214Z"
+    },
+    "aws-sdk-js-v3-usage": {
+      "installedAt": "2026-05-08T02:34:57.210Z",
+      "skillFolderHash": "62ae8b88569e68b87ed62072dc17867e795781d3",
+      "skillPath": "skills/developer-tools-skills/aws-sdk-js-v3-usage/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.210Z"
+    },
+    "aws-sdk-python-usage": {
+      "installedAt": "2026-05-08T02:34:57.210Z",
+      "skillFolderHash": "b5a86516c050d6ff82d964d2e1105c34095e4ad6",
+      "skillPath": "skills/developer-tools-skills/aws-sdk-python-usage/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.210Z"
+    },
+    "aws-sdk-swift-usage": {
+      "installedAt": "2026-05-08T02:34:57.211Z",
+      "skillFolderHash": "b09094fc5e414983df038fe40a2d34c433ca2d14",
+      "skillPath": "skills/developer-tools-skills/aws-sdk-swift-usage/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.211Z"
+    },
+    "aws-serverless": {
+      "installedAt": "2026-05-08T02:34:57.206Z",
+      "skillFolderHash": "cc41705dc06b1ca0fcbde1680cc5b5bcda64c2d2",
+      "skillPath": "skills/compute-skills/aws-serverless/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.206Z"
+    },
+    "aws-transform": {
+      "installedAt": "2026-05-08T02:34:57.212Z",
+      "skillFolderHash": "936ccdc2f0aa7fa640ff945c0ab4e5c431a7841a",
+      "skillPath": "skills/migration-and-modernization-skills/aws-transform/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.212Z"
+    },
+    "bro": {
+      "commit": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
+      "installedAt": "2026-08-25T01:38:32.503Z",
+      "skillFolderHash": "53c3b2c5dc11fe0ee4156468da27505df9239dc6",
+      "skillPath": "harness/pstack/claude-code/skills/bro/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-12-21T12:21:42.586Z"
+    },
+    "code-review": {
+      "installedAt": "2026-07-12T04:53:27.457Z",
+      "skillFolderHash": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:19:37.830Z"
+    },
+    "codebase-design": {
+      "installedAt": "2026-08-07T13:26:11.658Z",
+      "skillFolderHash": "4cbe1c131e1ea54109cb1e4e5f3c505810db6606",
+      "skillPath": "skills/engineering/codebase-design/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:20:30.199Z"
+    },
+    "configuring-vpc-endpoints-for-private-aws-service-access": {
+      "installedAt": "2026-05-08T02:34:57.212Z",
+      "skillFolderHash": "76457e7c587bd9645ac96d826c9eb79f99d1a4b9",
+      "skillPath": "skills/networking-and-content-delivery-skills/configuring-vpc-endpoints-for-private-aws-service-access/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.212Z"
+    },
+    "connecting-lambda-to-api-gateway": {
+      "installedAt": "2026-05-08T02:34:57.207Z",
+      "skillFolderHash": "80e0dfcca4bc14f12b06ba613cfdc979681f0c43",
+      "skillPath": "skills/compute-skills/connecting-lambda-to-api-gateway/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.207Z"
+    },
+    "connecting-lambda-to-dynamodb": {
+      "installedAt": "2026-05-08T02:34:57.207Z",
+      "skillFolderHash": "762da6fb1de0d08103abefe49a297eeabbe23ef1",
+      "skillPath": "skills/compute-skills/connecting-lambda-to-dynamodb/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.207Z"
+    },
+    "connecting-to-data-source": {
+      "installedAt": "2026-05-08T02:34:57.204Z",
+      "skillFolderHash": "fdf1a9393a6f69a1af34c7f4c62a8faed79fb47b",
+      "skillPath": "skills/analytics-skills/connecting-to-data-source/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.204Z"
+    },
+    "connecting-vpcs-with-peering": {
+      "installedAt": "2026-05-08T02:34:57.213Z",
+      "skillFolderHash": "8ed93fac71631b3ac7cddb54164af9e0ecf0453e",
+      "skillPath": "skills/networking-and-content-delivery-skills/connecting-vpcs-with-peering/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.213Z"
+    },
+    "creating-amazon-aurora-db-cluster-with-instances": {
+      "installedAt": "2026-05-08T02:34:57.209Z",
+      "skillFolderHash": "203a74e7dd1f77ce262d83af9b26879a2d3a016f",
+      "skillPath": "skills/database-skills/creating-amazon-aurora-db-cluster-with-instances/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.209Z"
+    },
+    "creating-api-gateway-stage": {
+      "installedAt": "2026-05-08T02:34:57.207Z",
+      "skillFolderHash": "aa4383643c66913d2aab87f7db82cb844dda722b",
+      "skillPath": "skills/compute-skills/creating-api-gateway-stage/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.207Z"
+    },
+    "creating-data-lake-table": {
+      "installedAt": "2026-05-08T02:34:57.204Z",
+      "skillFolderHash": "e002d486de553feac687ee4ba99af15e75993efa",
+      "skillPath": "skills/analytics-skills/creating-data-lake-table/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.204Z"
+    },
+    "creating-production-vpc-multi-az": {
+      "installedAt": "2026-05-08T02:34:57.213Z",
+      "skillFolderHash": "43bdf725c9dd95e32e39ecfda4611be37fd0f573",
+      "skillPath": "skills/networking-and-content-delivery-skills/creating-production-vpc-multi-az/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.213Z"
+    },
+    "creating-secrets-using-best-practices": {
+      "installedAt": "2026-05-08T02:34:57.215Z",
+      "skillFolderHash": "5f7fcd14f274f94619f8aeb68b7b9e6a26d1d3a5",
+      "skillPath": "skills/security-and-identity-skills/creating-secrets-using-best-practices/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.215Z"
+    },
+    "debugging-lambda-timeouts": {
+      "installedAt": "2026-05-08T02:34:57.208Z",
+      "skillFolderHash": "bf7b53b5fed2fa75250838c57e9c40e3b754580b",
+      "skillPath": "skills/compute-skills/debugging-lambda-timeouts/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.208Z"
+    },
+    "diagnosing-bugs": {
+      "installedAt": "2026-08-07T13:08:15.261Z",
+      "skillFolderHash": "5fdd6cc53385395441910b026c72d71768e993d4",
+      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:20:12.369Z"
+    },
+    "domain-modeling": {
+      "installedAt": "2026-08-07T13:25:38.565Z",
+      "skillFolderHash": "ea30ee454ba264543dbe40737973b1a5afb9f0e6",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-12T11:15:47.081Z"
+    },
+    "enabling-lambda-vpc-internet-access": {
+      "installedAt": "2026-05-08T02:34:57.213Z",
+      "skillFolderHash": "15c7631388cdb45b054f2ddd9cfb1f02e3bc81cd",
+      "skillPath": "skills/networking-and-content-delivery-skills/enabling-lambda-vpc-internet-access/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.213Z"
+    },
+    "exploring-data-catalog": {
+      "installedAt": "2026-05-08T02:34:57.204Z",
+      "skillFolderHash": "4465693dcbb638f022b1505f50fb5e87fd746408",
+      "skillPath": "skills/analytics-skills/exploring-data-catalog/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.204Z"
+    },
+    "exporting-rds-to-s3": {
+      "installedAt": "2026-05-08T02:34:57.209Z",
+      "skillFolderHash": "c962322eb8138f07034c6c3c27a1193a7f2589ef",
+      "skillPath": "skills/database-skills/exporting-rds-to-s3/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.209Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-06-14T03:48:27.659Z",
+      "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-06-14T03:48:27.659Z"
+    },
+    "finding-data-lake-assets": {
+      "installedAt": "2026-05-08T02:34:57.204Z",
+      "skillFolderHash": "59fe4adaa717e7d9fb77d82681a26d610f48544a",
+      "skillPath": "skills/analytics-skills/finding-data-lake-assets/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.204Z"
+    },
+    "grill-me": {
+      "installedAt": "2026-07-09T12:00:17.061Z",
+      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:19:55.582Z"
+    },
+    "grill-with-docs": {
+      "installedAt": "2026-08-07T13:17:10.209Z",
+      "skillFolderHash": "eedaf2562c83155115e9c649fa3ecaac2e10e81d",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-09-18T11:58:10.725Z"
+    },
+    "grilling": {
+      "installedAt": "2026-07-09T12:00:30.092Z",
+      "skillFolderHash": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:19:58.468Z"
+    },
+    "handoff": {
+      "installedAt": "2026-07-07T03:40:14.253Z",
+      "skillFolderHash": "ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
+      "skillPath": "skills/productivity/handoff/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T06:47:54.067Z"
+    },
+    "herdr": {
+      "installedAt": "2026-08-08T01:16:17.968Z",
+      "skillFolderHash": "2be0d86d481d1bb29c62e11ef37b78d27d01b478",
+      "skillPath": "skills/herdr/SKILL.md",
+      "source": "herdrdev/herdr",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/herdrdev/herdr.git",
+      "updatedAt": "2026-10-15T07:24:42.820Z"
+    },
+    "implement": {
+      "installedAt": "2026-07-12T04:45:27.996Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "4804b466ab26c9b9d8d42917547db133d1f20a9f",
+      "skillPath": "skills/engineering/implement/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:20:57.647Z"
+    },
+    "implement-spec": {
+      "commit": "dd2998c1681477d413eb1361038298f37aab3b82",
+      "installedAt": "2026-12-26T02:22:45.865Z",
+      "skillFolderHash": "407c196f5c88af53c71efc8f31ee37c02dbb12e7",
+      "skillPath": ".agents/skills/implement-spec/SKILL.md",
+      "source": "iAziz786/dotfiles",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/iAziz786/dotfiles.git",
+      "updatedAt": "2026-12-26T02:22:45.865Z"
+    },
+    "ingesting-into-data-lake": {
+      "installedAt": "2026-05-08T02:34:57.205Z",
+      "skillFolderHash": "ce8177c4719c055afa851b1622699d3f1556fb4c",
+      "skillPath": "skills/analytics-skills/ingesting-into-data-lake/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.205Z"
+    },
+    "last30days": {
+      "installedAt": "2026-06-14T03:48:20.295Z",
+      "skillFolderHash": "63ee58e42ad33abd1e5b114f8f28f367681cb8ff",
+      "skillPath": "skills/last30days/SKILL.md",
+      "source": "mvanhorn/last30days-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mvanhorn/last30days-skill.git",
+      "updatedAt": "2026-06-14T03:48:20.295Z"
+    },
+    "launching-ec2-instance-with-best-practices": {
+      "installedAt": "2026-05-08T02:34:57.208Z",
+      "skillFolderHash": "e50b82e9b67a9da646144c6ad02c7811e28dd930",
+      "skillPath": "skills/compute-skills/launching-ec2-instance-with-best-practices/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.208Z"
+    },
+    "ola": {
+      "installedAt": "2026-09-23T04:08:44.064Z",
+      "skillFolderHash": "7e665338edbb65a4720688c24241bfe97f7482db",
+      "skillPath": "ola/SKILL.md",
+      "source": "iAziz786/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/iAziz786/skills.git",
+      "updatedAt": "2026-09-23T04:08:44.064Z"
+    },
+    "pr": {
+      "installedAt": "2026-10-03T02:32:25.037Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "00b896d811adffad747c7ca30078d909d60c7f93",
+      "skillPath": "skills/engineering/pr/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-03T02:32:25.037Z"
+    },
+    "prototype": {
+      "installedAt": "2026-08-06T00:29:29.325Z",
+      "skillFolderHash": "e41d92e171f074a2b6887d8f6faca4a15c83d1ca",
+      "skillPath": "skills/engineering/prototype/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-11T02:52:08.492Z"
+    },
+    "querying-data-lake": {
+      "installedAt": "2026-05-08T02:34:57.205Z",
+      "skillFolderHash": "1266553803006b206ef0a072ef64e007eea2a787",
+      "skillPath": "skills/analytics-skills/querying-data-lake/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.205Z"
+    },
+    "research": {
+      "installedAt": "2026-08-06T00:29:15.957Z",
+      "skillFolderHash": "2f8f36af48796faed5c687c75bb650071631a984",
+      "skillPath": "skills/engineering/research/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:20:05.600Z"
+    },
+    "search": {
+      "installedAt": "2026-07-24T10:49:11.279Z",
+      "skillFolderHash": "4e8bc57e77356794a209bbab189611d855e8a546",
+      "skillPath": "search/SKILL.md",
+      "source": "iAziz786/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/iAziz786/skills.git",
+      "updatedAt": "2026-07-24T11:50:43.857Z"
+    },
+    "securing-s3-buckets": {
+      "installedAt": "2026-05-08T02:34:57.215Z",
+      "skillFolderHash": "5b9ad4ca5296ec8bf36ecd853fcad465cd6f9e84",
+      "skillPath": "skills/storage-skills/securing-s3-buckets/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.215Z"
+    },
+    "sentry-cli": {
+      "installedAt": "2026-10-22T03:18:11.040Z",
+      "skillFolderHash": "",
+      "source": "cli.sentry.dev",
+      "sourceBaseUrl": "https://cli.sentry.dev",
+      "sourceType": "well-known",
+      "sourceUrl": "https://cli.sentry.dev/.well-known/skills/sentry-cli/SKILL.md",
+      "updatedAt": "2026-12-19T10:06:55.969Z",
+      "wellKnownDigest": "sha256:cced8f2cb4405c16f29621b89e111c54bd0d8f9cdd9a89f04df8546788f50100"
+    },
+    "setting-up-cloudtrail-multi-region": {
+      "installedAt": "2026-05-08T02:34:57.214Z",
+      "skillFolderHash": "c9a911c9edba7d4646b39762f44396979ed564dd",
+      "skillPath": "skills/operations-skills/setting-up-cloudtrail-multi-region/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.214Z"
+    },
+    "setting-up-cloudwatch-alarm-notifications": {
+      "installedAt": "2026-05-08T02:34:57.214Z",
+      "skillFolderHash": "8a3719681b1ea1b4ac3081660fef606be9b2b97c",
+      "skillPath": "skills/operations-skills/setting-up-cloudwatch-alarm-notifications/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.214Z"
+    },
+    "setting-up-ec2-instance-profiles": {
+      "installedAt": "2026-05-08T02:34:57.209Z",
+      "skillFolderHash": "c26b1086801dde18805963ddf3320d6c10c5b3a5",
+      "skillPath": "skills/compute-skills/setting-up-ec2-instance-profiles/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.209Z"
+    },
+    "setup-matt-pocock-skills": {
+      "installedAt": "2026-08-07T13:12:45.384Z",
+      "skillFolderHash": "b644b684781fd5baae57f6be000a180a4d4448d7",
+      "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:20:23.750Z"
+    },
+    "show-me": {
+      "installedAt": "2026-08-13T01:42:59.963Z",
+      "skillFolderHash": "362200ac2fb3c17b765049444e88de73767e6d08",
+      "skillPath": "plugins/show-me/skills/show-me/SKILL.md",
+      "source": "humanlayer/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/humanlayer/skills.git",
+      "updatedAt": "2026-10-03T02:33:09.836Z"
+    },
+    "show-me-your-work": {
+      "installedAt": "2026-08-25T01:39:03.225Z",
+      "skillFolderHash": "bc5101de50dfb902248e7983751947706f6cdf49",
+      "skillPath": "pstack/skills/show-me-your-work/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-08-25T01:39:03.225Z"
+    },
+    "storing-and-querying-vectors": {
+      "installedAt": "2026-05-08T02:34:57.216Z",
+      "skillFolderHash": "88b15245e5571e329a3a2b7082fee10eb28d8c31",
+      "skillPath": "skills/storage-skills/storing-and-querying-vectors/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.216Z"
+    },
+    "tdd": {
+      "installedAt": "2026-07-12T05:31:30.222Z",
+      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-12T13:38:42.896Z"
+    },
+    "to-questionnaire": {
+      "installedAt": "2026-08-06T00:11:41.861Z",
+      "skillFolderHash": "46dfbeeba12a9e52eef446676f42e7551023d9a9",
+      "skillPath": "skills/productivity/to-questionnaire/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:20:00.995Z"
+    },
+    "to-spec": {
+      "installedAt": "2026-07-09T11:58:43.715Z",
+      "skillFolderHash": "136b9651747cfccbfbb7c50a6b0dfb757e7547d2",
+      "skillPath": "skills/engineering/to-spec/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-05T08:05:50.249Z"
+    },
+    "to-tickets": {
+      "installedAt": "2026-07-09T11:59:14.440Z",
+      "skillFolderHash": "2dee20ad722a31c04ededf9f2d83842473573045",
+      "skillPath": "skills/engineering/to-tickets/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-11T02:45:17.316Z"
+    },
+    "triage": {
+      "installedAt": "2026-08-07T13:09:25.168Z",
+      "skillFolderHash": "4cb951d62ecccaed601cdc5f9a1b7b3d8a799635",
+      "skillPath": "skills/engineering/triage/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:20:15.780Z"
+    },
+    "troubleshooting-application-failures": {
+      "installedAt": "2026-05-08T02:34:57.214Z",
+      "skillFolderHash": "75db7ac1a70f399dbc8068e610e9f89774edf3bb",
+      "skillPath": "skills/operations-skills/troubleshooting-application-failures/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.214Z"
+    },
+    "troubleshooting-efs": {
+      "installedAt": "2026-05-08T02:34:57.216Z",
+      "skillFolderHash": "8dc5677a0139655d26031e31c380ec189a3a40aa",
+      "skillPath": "skills/storage-skills/troubleshooting-efs/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.216Z"
+    },
+    "troubleshooting-s3-files": {
+      "installedAt": "2026-05-08T02:34:57.216Z",
+      "skillFolderHash": "58bd3c28eea95066415cd8e5c30709075ddf63a0",
+      "skillPath": "skills/storage-skills/troubleshooting-s3-files/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "updatedAt": "2026-05-08T02:34:57.216Z"
+    },
+    "unslop": {
+      "installedAt": "2026-08-25T04:38:20.922Z",
+      "skillFolderHash": "4e572dd70e5557f490e3991c52ea58f0dcee8936",
+      "skillPath": "pstack/skills/unslop/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-10-12T10:35:45.300Z"
+    },
+    "wayfinder": {
+      "installedAt": "2026-08-07T13:25:48.840Z",
+      "skillFolderHash": "25da74eadc3e388b2f2a2cc716f3d44b2fb9dfe0",
+      "skillPath": "skills/engineering/wayfinder/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-29T11:20:26.755Z"
+    },
+    "writing-for-agents": {
+      "installedAt": "2026-08-07T13:29:37.363Z",
+      "skillFolderHash": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-17T12:17:14.575Z"
+    }
+  },
+  "version": 3
 }
