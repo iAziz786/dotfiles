@@ -150,9 +150,6 @@ alias n="nvim"
 alias rm="rip"
 alias xx="exit"
 
-# Opening zellij
-alias zj="zellij"
-
 # Add zig if exist
 [[ -d "$HOME/.zig" ]] && export PATH="$PATH:$HOME/.zig"
 
