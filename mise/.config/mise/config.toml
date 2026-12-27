@@ -55,11 +55,20 @@ zoxide = "latest"
 bat = "latest"
 cloudflared = "latest"
 vultr-cli = "latest"
+neovim = "latest"
+hcloud = "latest"
+kubectl = "latest"
+terraform = "latest"
+ripgrep = "latest"
+fd = "latest"
+yarn = "1"
+zig = "latest"
 "cargo:rm-improved" = "0.13.1"
 
 "aqua:getsentry/toolkit/cli" = "4"
 "npm:@opencode/browse" = "latest"
 "npm:cf" = "latest"
+"npm:corepack" = "latest"
 "npm:sidetone" = { version = "latest", allow_low_downloads = true }
 "http:razorpay" = { version = "latest", url = 'https://razorpay.com/cli/latest/razorpay_{{ os(macos="mac-os") }}_{{ arch(x64="x86_64", arm64="arm64") }}.tar.gz', version_list_url = "https://api.github.com/repos/razorpay/razorpay-cli/tags", version_json_path = ".[].name", version_order = "semver" }
 
