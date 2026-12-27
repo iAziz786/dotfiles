@@ -64,6 +64,7 @@ fd = "latest"
 yarn = "1"
 zig = "latest"
 "cargo:rm-improved" = "0.13.1"
+cargo-binstall = "latest"
 
 "aqua:getsentry/toolkit/cli" = "4"
 "npm:@opencode/browse" = "latest"
