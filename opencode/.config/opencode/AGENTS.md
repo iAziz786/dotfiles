@@ -38,7 +38,7 @@ Before you start, tell me in a sentence or two what you plan to do. While you wo
 - Do not use `grep`, use `rg`
 - Do not use `find`, use `fd`
 - Do not use `rm`, use `rip`
-- Do not use `sleep`: it causes unnecessary waits on a task; wait for the actual completion signal instead
+- Do not use `sleep`: wait for the actual completion signal instead
 
 ## Output Style & Flow Rules
 
